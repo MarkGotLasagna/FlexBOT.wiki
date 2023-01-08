@@ -1,8 +1,8 @@
 # Welcome to the FlexBOT wiki!
+Here I'll guide you through the steps to install a "FlexBOT 💽" instance for the most common platforms.
 
 ## Installing "FlexBOT 💽" on Windows
 Here I'll guide you through the steps required to install a "FlexBOT 💽" instance on your Windows machine.
-> _NOTE: you're still required to change `myDirectory`, `myGuilds` and add a `.env` file afterwards_
 
 ### Steps
 1) **Install** Python3.10 from the Microsoft Store by clicking this [_link_](https://www.microsoft.com/store/productId/9PJPW5LDXLZ5).
