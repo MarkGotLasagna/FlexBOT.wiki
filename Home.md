@@ -11,7 +11,7 @@ This section will assume `apt` as the _package manager_, and `kali` as the _Linu
 6) **Add** your `TOKEN` in the `.env` file
 7) **Start** your BOT with `python3 main.py`
 
-# Installing on MacOS [ coming soon ]
+# Installing on MacOS [coming soon]
 
 # Installing on Windows
 1) **Install** "Python3.10" from the Microsoft Store by clicking this [_link_](https://www.microsoft.com/store/productId/9PJPW5LDXLZ5).
