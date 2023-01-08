@@ -1,10 +1,7 @@
-# Welcome to the FlexBOT wiki!
-Here I'll guide you through the steps to install a "FlexBOT 💽" instance for the most common platforms.
-
-## Installing "FlexBOT 💽" on Windows
+# Installing "FlexBOT 💽" on Windows
 Here I'll guide you through the steps required to install a "FlexBOT 💽" instance on your Windows machine.
 
-### Steps
+## Steps
 1) **Install** Python3.10 from the Microsoft Store by clicking this [_link_](https://www.microsoft.com/store/productId/9PJPW5LDXLZ5).
 > Installing Python3.10 from the store will ensure all environment variables to be installed and set accordingly; as much as I don't like the store, installing from there is painless.
 2) **Install** Git by clicking this [_link_](https://git-scm.com/download/win) and following the menus presented by the installer.
