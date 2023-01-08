@@ -1,4 +1,4 @@
-Welcome to the FlexBOT wiki!
+# Welcome to the FlexBOT wiki!
 
 ## Installing "FlexBOT 💽" on Windows
 Here I'll guide you through the steps required to install a "FlexBOT 💽" instance on your Windows machine.
