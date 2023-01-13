@@ -11,7 +11,15 @@ This section will assume `apt` as the _package manager_, and `kali` as the _Linu
 6) **Add** your `TOKEN` in the `.env` file
 7) **Start** your BOT with `python3 main.py`
 
-# Installing on MacOS [coming soon]
+# Installing on MacOS
+
+1) **Check** for "Python3.10". Most likely, "Python2.7" is already installed, but for "pip" and "pipenv" to work as a whole, you need the latest stable release (or 3.10 to the least). If not present, or some errors are encountered when following the steps below, install it from the [Official releases by python.org](https://www.python.org/downloads/macos/)
+2) **Install** "pip" with the following `curl https://bootstrap.pypa.io/get-pip.py | python3`
+3) **Install** "Pipenv" with `python3 -m pip install pipenv`
+4) **Clone** the repo with `git clone https://github.com/MarkGotLasagna/FlexBOT` and `cd` into it
+5) `python3 -m pipenv install` to **install the virtual environment** and `python3 -m pipenv shell` to **run a subshell**
+6) **Add** your `TOKEN` in the `.env` file
+7) **Start** your BOT with `python3 main.py`
 
 # Installing on Windows
 1) **Install** "Python3.10" from the Microsoft Store by clicking this [_link_](https://www.microsoft.com/store/productId/9PJPW5LDXLZ5).
